@@ -1,5 +1,6 @@
 # Browsers-NoVNC wiki
-Wiki to tell you why the browser is not added 
+This Wiki will tell you why the browser is not added to this repository
+
 A list of browsers that are added to this repository
 * Google Chrome
 * Firefox
@@ -13,19 +14,27 @@ A list of browsers that are added to this repository
 * Librewolf
 * Waterfox
 
+A list of browsers that are not added because of errors
+
+* Opera
+* Brave
+* Microsoft Edge
+
 ## Errors with browsers 
 Brave
 
-What happened to brave In the NoVNC session?
+Problems with Brave
 
 On Brave every time you open a tab or search something up it will constantly show an AWW SNAP error message
 
 Microsoft Edge
 
-What happened to Microsoft Edge in NoVNC Session?
+Problems with Microsoft Edge
 
 Same thing that happened to brave
 
 Opera 
+
+Problems with Opera
 
 Same thing happened to brave and Microsoft
