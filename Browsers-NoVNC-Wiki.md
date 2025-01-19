@@ -25,3 +25,7 @@ Microsoft Edge
 What happened to Microsoft Edge in NoVNC Session?
 
 Same thing that happened to brave
+
+Opera 
+
+Same thing happened to brave and Microsoft
