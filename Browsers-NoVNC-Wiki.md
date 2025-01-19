@@ -14,10 +14,14 @@ A list of browsers that are added to this repository
 * Waterfox
 
 ## Errors with browsers 
-* Brave
-What happened to brave?
+Brave
+
+What happened to brave In the NoVNC session?
+
 On Brave every time you open a tab it will constantly show an AWW SNAP error message
 
-* Microsoft Edge
-What happened to Microsoft Edge?
+Microsoft Edge
+
+What happened to Microsoft Edge in NoVNC Session?
+
 Same thing that happened to brave
