@@ -18,7 +18,7 @@ Brave
 
 What happened to brave In the NoVNC session?
 
-On Brave every time you open a tab it will constantly show an AWW SNAP error message
+On Brave every time you open a tab or search something up it will constantly show an AWW SNAP error message
 
 Microsoft Edge
 
