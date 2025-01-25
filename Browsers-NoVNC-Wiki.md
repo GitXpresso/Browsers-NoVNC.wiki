@@ -15,5 +15,7 @@ A list of browsers that are added to this repository
 * Zen
 * Icecat
 * Brave
-
+* Thorium
+* Chromium
+* Microsoft Edge
 * Opera
